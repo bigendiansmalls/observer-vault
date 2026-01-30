@@ -317,7 +317,7 @@ pnpm run build
 cd release
 # Pick the desired app bundle: mac, mac-arm64, or mac-universal
 cd mac-arm64
-codesign --force --deep --sign - Signal.app
+codesign --force --deep --sign - Observer\ Vault.app
 ```
 
 3. Now you can run the app locally.
